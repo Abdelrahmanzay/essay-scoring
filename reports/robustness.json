@@ -1,0 +1,72 @@
+{
+  "length": {
+    "Words in random order": 0.0,
+    "Sentences in random order": 0.0,
+    "Second half deleted": -18.7499453897123,
+    "First half pasted twice": -0.11478329855711482,
+    "Answer to a different topic (3-6)": -0.030735226386537084
+  },
+  "features": {
+    "Words in random order": -0.508160420978049,
+    "Sentences in random order": -0.14904933339631615,
+    "Second half deleted": -16.053751483812245,
+    "First half pasted twice": -6.191448232551668,
+    "Answer to a different topic (3-6)": -1.533123731961727
+  },
+  "hmm": {
+    "Words in random order": -0.02718896527588158,
+    "Sentences in random order": -0.03268688119955089,
+    "Second half deleted": -14.827728439828046,
+    "First half pasted twice": -0.8053955881871472,
+    "Answer to a different topic (3-6)": -25.48714093342045
+  },
+  "rnn_text": {
+    "Words in random order": -0.05783848671339949,
+    "Sentences in random order": 0.007520226835668105,
+    "Second half deleted": -3.6763507180390254,
+    "First half pasted twice": -3.5782778183334196,
+    "Answer to a different topic (3-6)": -1.1404764777709928
+  },
+  "gru_text": {
+    "Words in random order": -0.27632017157625627,
+    "Sentences in random order": 0.32924884249471736,
+    "Second half deleted": -13.379199510632722,
+    "First half pasted twice": -2.3766933641955874,
+    "Answer to a different topic (3-6)": -3.822557864897284
+  },
+  "lstm_text": {
+    "Words in random order": 0.6455323105659444,
+    "Sentences in random order": 0.8923051267124232,
+    "Second half deleted": -13.101548201229118,
+    "First half pasted twice": -2.7907448644765207,
+    "Answer to a different topic (3-6)": -0.526295868727648
+  },
+  "rnn": {
+    "Words in random order": -1.0842171974542534,
+    "Sentences in random order": -0.037265645249189225,
+    "Second half deleted": -16.503724004939972,
+    "First half pasted twice": -8.035342666392745,
+    "Answer to a different topic (3-6)": -2.132988770534694
+  },
+  "gru": {
+    "Words in random order": -1.7839055296578297,
+    "Sentences in random order": -0.2155538106818143,
+    "Second half deleted": -15.478483080610395,
+    "First half pasted twice": -7.405075621385955,
+    "Answer to a different topic (3-6)": -0.7531665231136816
+  },
+  "lstm": {
+    "Words in random order": -1.7080940889843874,
+    "Sentences in random order": -0.09987200546758897,
+    "Second half deleted": -16.185531708996905,
+    "First half pasted twice": -8.149330200026808,
+    "Answer to a different topic (3-6)": -1.82045661429529
+  },
+  "transformer": {
+    "Words in random order": -19.283809449662435,
+    "Sentences in random order": 0.0637489179200305,
+    "Second half deleted": -14.33404874307796,
+    "First half pasted twice": -5.494919241470356,
+    "Answer to a different topic (3-6)": -1.9054886198280792
+  }
+}

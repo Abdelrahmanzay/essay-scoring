@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.log
+*.tmp
+# Downloaded by scripts/download_data.py
+data/*.tsv
+data/*.gz
+# Over GitHub's 100 MB limit: share distilbert-model.zip separately
+models/transformer/
